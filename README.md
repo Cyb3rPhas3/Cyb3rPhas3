@@ -1,16 +1,21 @@
-## Hi there 👋
+# Cyb3rPhas3
 
-<!--
-**Cyb3rPhas3/Cyb3rPhas3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building one bit at a time.**
 
-Here are some ideas to get you started:
+I enjoy exploring the intersection of hardware and software, from electronics on the bench to embedded development and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm into
+
+- Embedded systems and microcontrollers
+- LoRa and mesh networking
+- Cybersecurity and home labs
+- Electronics, RF and CAD
+- Life safety and low-voltage systems
+
+### Current focus
+
+**1ntoTheM3sh** — my ongoing exploration of mesh networking and firmware development.
+
+I'm learning by building, testing, breaking things, understanding why, and iterating. I value clear documentation, repeatable experiments and understanding how the systems I work on actually operate.
+
+**Build. Test. Learn. Repeat.**
